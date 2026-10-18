@@ -417,6 +417,13 @@ export function LoginPage() {
                   <span className="button-shine" />
                 </button>
               </div>
+              {mode === "sign-up" ? (
+                <p className="auth-consent">
+                  By creating an account, you agree to our{" "}
+                  <Link to="/terms">Terms &amp; Conditions</Link> and{" "}
+                  <Link to="/privacy">Privacy Policy</Link>.
+                </p>
+              ) : null}
               <div className="auth-mode-switch">
                 <span>{mode === "sign-in" ? "New to iTE?" : "Already have an account?"}</span>
                 <button

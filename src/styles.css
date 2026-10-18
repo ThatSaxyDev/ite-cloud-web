@@ -6389,6 +6389,21 @@ code {
 }
 .docs-footer-links a:hover { color: var(--text); }
 
+.auth-consent {
+    margin: 10px 0 0;
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.auth-consent a {
+    color: var(--text);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+}
+
+.auth-consent a:hover { color: var(--text-soft); }
+
 @media (max-width: 720px) {
     .legal-article { width: min(100% - 2rem, 52rem); }
     .record-footer__links { order: 2; gap: 1rem; }
