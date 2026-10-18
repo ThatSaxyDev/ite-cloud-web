@@ -1,5 +1,8 @@
 [build]
-command = "rm -rf node_modules package-lock.json && npm install && npm run build"
+# Install from the committed lockfile. Deleting it forces npm to rebuild the
+# dependency tree from scratch, which crashes npm 10.x with
+# "Cannot read properties of null (reading 'edgesOut')" (fixed in npm 11.6).
+command = "npm ci && npm run build"
 publish = "dist"
 
 [[headers]]
