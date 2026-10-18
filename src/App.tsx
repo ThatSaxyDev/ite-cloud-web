@@ -20,7 +20,10 @@ import { CliAuthPage } from "@/pages/CliAuthPage";
 import { DocsPage } from "@/pages/DocsPage";
 import { LoginPage } from "@/pages/LoginPage";
 import { PricingPage } from "@/pages/PricingPage";
+import { PrivacyPage } from "@/pages/PrivacyPage";
 import { SettingsPage } from "@/pages/SettingsPage";
+import { SupportPage } from "@/pages/SupportPage";
+import { TermsPage } from "@/pages/TermsPage";
 
 const PRELOADER_SEEN_KEY = "ite-web-preloader-seen";
 
@@ -74,12 +77,12 @@ function HomePage() {
     <section className="record-hero" id="main-content"><div className="record-hero__copy"><p>iTE /</p><h1>Terminal-native<br /><em>coding agent</em></h1><p>'…if you only had one prompt, what would it be?'</p></div><AgentConstellation /><div className="record-hero__install"><p>INSTALL ITE</p><InstallLine /></div></section>
     <section className="record-reel"><video autoPlay loop muted playsInline preload="metadata" poster="/ite-prev.png" src="/demo.mp4" /></section>
     <section className="record-close"><div className="record-close__logo"><MetalLogo3D /></div><div className="record-close__links"><Link to="/docs">Documentation ↗</Link><Link to={accountHref}>{accountLabel} ↗</Link></div></section>
-    <footer className="record-footer"><p>© {new Date().getFullYear()} iTE</p><a href="https://kiishi.space" rel="noreferrer" target="_blank">Kiishi David ↗</a></footer>
+    <footer className="record-footer"><p>© {new Date().getFullYear()} iTE</p><nav className="record-footer__links" aria-label="Legal"><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link><Link to="/support">Support</Link></nav><a href="https://kiishi.space" rel="noreferrer" target="_blank">Kiishi David ↗</a></footer>
   </main>;
 }
 
 export function App() {
   const [showPreloader, setShowPreloader] = useState(() => typeof window === "undefined" || window.sessionStorage.getItem(PRELOADER_SEEN_KEY) !== "1");
   function doneLoading() { window.sessionStorage.setItem(PRELOADER_SEEN_KEY, "1"); setShowPreloader(false); }
-  return <>{showPreloader ? <StartupPreloader onComplete={doneLoading} /> : null}<GlobalInteractionEffects /><div className="app-ambient" aria-hidden="true"><AmbientTriangles className="triangle-field-global" /></div><Routes><Route path="/" element={<HomePage />} /><Route path="/docs" element={<DocsPage />} /><Route path="/pricing" element={<PricingPage />} /><Route path="/login" element={<LoginPage />} /><Route path="/auth/cli" element={<CliAuthPage />} /><Route path="/account" element={<AccountLayout />}><Route index element={<Navigate to="/account/settings" replace />} /><Route path="billing" element={<BillingPage />} /><Route path="sessions" element={<AccountSessionsPage />} /><Route path="usage" element={<ActivityPage />} /><Route path="activity" element={<Navigate to="/account/usage" replace />} /><Route path="settings" element={<SettingsPage />} /></Route><Route path="*" element={<Navigate to="/" replace />} /></Routes></>;
+  return <>{showPreloader ? <StartupPreloader onComplete={doneLoading} /> : null}<GlobalInteractionEffects /><div className="app-ambient" aria-hidden="true"><AmbientTriangles className="triangle-field-global" /></div><Routes><Route path="/" element={<HomePage />} /><Route path="/docs" element={<DocsPage />} /><Route path="/pricing" element={<PricingPage />} /><Route path="/privacy" element={<PrivacyPage />} /><Route path="/terms" element={<TermsPage />} /><Route path="/support" element={<SupportPage />} /><Route path="/login" element={<LoginPage />} /><Route path="/auth/cli" element={<CliAuthPage />} /><Route path="/account" element={<AccountLayout />}><Route index element={<Navigate to="/account/settings" replace />} /><Route path="billing" element={<BillingPage />} /><Route path="sessions" element={<AccountSessionsPage />} /><Route path="usage" element={<ActivityPage />} /><Route path="activity" element={<Navigate to="/account/usage" replace />} /><Route path="settings" element={<SettingsPage />} /></Route><Route path="*" element={<Navigate to="/" replace />} /></Routes></>;
 }

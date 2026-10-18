@@ -1264,6 +1264,11 @@ args = ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/files"]`}
             </a>
             .
           </p>
+          <nav className="docs-footer-links" aria-label="Legal">
+            <Link to="/privacy">Privacy</Link>
+            <Link to="/terms">Terms</Link>
+            <Link to="/support">Support</Link>
+          </nav>
         </footer>
       </section>
     </main>
