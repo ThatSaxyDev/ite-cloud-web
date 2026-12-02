@@ -431,11 +431,11 @@ export function DocsPage() {
 
               <CodeBlock
                 label="macOS / Linux"
-                code="curl -fsSL https://ite.kiishi.space/install.sh | bash"
+                code="curl -fsSL https://ite.kiishi.live/install.sh | bash"
               />
               <CodeBlock
                 label="Windows"
-                code="irm https://ite.kiishi.space/install.ps1 | iex"
+                code="irm https://ite.kiishi.live/install.ps1 | iex"
               />
               <CodeBlock label="pipx" code="pipx install ite-agent" />
               <CodeBlock label="uv" code="uv tool install ite-agent" />
@@ -1259,7 +1259,7 @@ args = ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/files"]`}
         <footer className="docs-footer">
           <p>
             © {new Date().getFullYear()} iTE. Built by{" "}
-            <a href="https://kiishi.space" rel="noreferrer" target="_blank">
+            <a href="https://kiishi.live" rel="noreferrer" target="_blank">
               Kiishi David
             </a>
             .

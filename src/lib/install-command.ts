@@ -1,6 +1,6 @@
 export const INSTALL_COMMANDS = {
-  curl: "curl -fsSL https://ite.kiishi.space/install.sh | bash",
-  windows: "irm https://ite.kiishi.space/install.ps1 | iex",
+  curl: "curl -fsSL https://ite.kiishi.live/install.sh | bash",
+  windows: "irm https://ite.kiishi.live/install.ps1 | iex",
   pipx: "pipx install ite-agent",
   uv: "uv tool install ite-agent"
 } as const;

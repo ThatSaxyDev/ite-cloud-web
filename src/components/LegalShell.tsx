@@ -41,7 +41,7 @@ export function LegalShell({
       </article>
       <footer className="record-footer">
         <p>© {new Date().getFullYear()} iTE</p>
-        <a href="https://kiishi.space" rel="noreferrer" target="_blank">
+        <a href="https://kiishi.live" rel="noreferrer" target="_blank">
           Kiishi David ↗
         </a>
       </footer>
