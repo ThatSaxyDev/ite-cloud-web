@@ -279,7 +279,11 @@ export function LocalWorkflowSections() {
           <code>/new</code> starts a thread, <code>/rename &lt;name&gt;</code>{" "}
           gives it a title, and <code>/close</code> closes the current thread.{" "}
           <code>/clear</code> clears conversation history. To preserve the
-          current conversation and start fresh, use <code>/new</code>.
+          current conversation and start fresh, use <code>/new</code>. To carry
+          the work into a separate thread, use <code>/fork</code>: it writes a
+          brief covering the goal, what is already done, the current state, and
+          the next step, then opens a new session with that brief as its first
+          message.
         </p>
         <h3>Context windows</h3>
         <p>
@@ -516,6 +520,10 @@ const COMMAND_GROUPS: readonly { title: string; rows: Rows }[] = [
     title: "Sessions",
     rows: [
       ["/new, /close", "Start or close a thread."],
+      [
+        "/fork [--from <id>]",
+        "Summarise this conversation into the opening message of a new session.",
+      ],
       [
         "/sessions [<id>|--all|--list]",
         "Browse or resume saved conversations.",
