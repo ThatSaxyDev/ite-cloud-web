@@ -1,31 +1,31 @@
 {
-  "version": "0.2.48",
-  "generated_at": "2026-12-24T04:56:34.673479+00:00",
+  "version": "0.2.50",
+  "generated_at": "2026-12-24T14:10:47.737923+00:00",
   "assets": {
     "darwin-arm64": {
-      "url": "https://github.com/ThatSaxyDev/ite-releases/releases/download/v0.2.48/ite-0.2.48-darwin-arm64.tar.gz",
-      "sha256": "66a31dc09ef96f094010898de2a726606c8cf106e66deeb6ea8a4ff189d0f66c",
+      "url": "https://github.com/ThatSaxyDev/ite-releases/releases/download/v0.2.50/ite-0.2.50-darwin-arm64.tar.gz",
+      "sha256": "6851f8f53a81f7256298680bf517d175dadb139b04fc3357765e3a3d25b75109",
       "archiveType": "tar.gz",
       "executable": "ite",
       "label": "macOS Apple Silicon"
     },
     "darwin-x64": {
-      "url": "https://github.com/ThatSaxyDev/ite-releases/releases/download/v0.2.48/ite-0.2.48-darwin-x64.tar.gz",
-      "sha256": "c419bc3fb3b0ab9cc0de81e4339b9dce164fda6fb9190a41936829027c539c9f",
+      "url": "https://github.com/ThatSaxyDev/ite-releases/releases/download/v0.2.50/ite-0.2.50-darwin-x64.tar.gz",
+      "sha256": "0b4c8d6edb0dc6c8e34f67054b512f98f4ec300daee5c7ee082985d73840cd34",
       "archiveType": "tar.gz",
       "executable": "ite",
       "label": "macOS Intel"
     },
     "linux-x64": {
-      "url": "https://github.com/ThatSaxyDev/ite-releases/releases/download/v0.2.48/ite-0.2.48-linux-x64.tar.gz",
-      "sha256": "529b2da9a77713d2373d8313e14954fef4a169a20c195dd9e3251c70d5c1f278",
+      "url": "https://github.com/ThatSaxyDev/ite-releases/releases/download/v0.2.50/ite-0.2.50-linux-x64.tar.gz",
+      "sha256": "050587c07657952b48b1a00a2f5d9e6a0651ac22ee587e33a60c37cc0e0d42ed",
       "archiveType": "tar.gz",
       "executable": "ite",
       "label": "Linux x86_64"
     },
     "win32-x64": {
-      "url": "https://github.com/ThatSaxyDev/ite-releases/releases/download/v0.2.48/ite-0.2.48-win32-x64.zip",
-      "sha256": "29dfa7dd536745363237f4a9fae903d9a074440f7a36818e866196d162f5dc36",
+      "url": "https://github.com/ThatSaxyDev/ite-releases/releases/download/v0.2.50/ite-0.2.50-win32-x64.zip",
+      "sha256": "585ee7e621126fb70cc7d0646530c1f0f3c2f65ef31f7353fbeac85b7272a0ad",
       "archiveType": "zip",
       "executable": "ite.exe",
       "label": "Windows x86_64"
